@@ -1,0 +1,91 @@
+:root {
+    /* Colors */
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+
+    /* font */
+    --inter: "Inter", sans-serif;
+    --body: 14px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-size: var(--body);
+    font-family: var(--inter);
+    background-color: var(--grey-900);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--grey-800);
+    margin: 70px 20px;
+    padding: 30px;
+    width: 280px;
+}
+
+.container h2 {
+    margin-top: 20px;
+}
+
+.career {
+    font-size: 12px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.location {
+    color: var(--green);
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.profile {
+    border-radius: 50%;
+    width: 60px;
+    height: auto;
+}
+
+.button {
+    padding: 10px;
+    background-color: var(--grey-700);
+    width: 230px;
+    text-align: center;
+    margin-top: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: var(--green);
+    transition: all 200ms ease-in-out;
+}
+
+.button:hover p {
+    color: black;
+}
+
+.button p {
+    font-weight: 600;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
